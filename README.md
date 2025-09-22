@@ -38,7 +38,7 @@ Say **"goodbye"** to exit.
 
 ---
 
-## Author
+## 👨‍💻 Author
 
 Built by **Bilal Saeed** as part of an AI projects portfolio.  
 🔗 [GitHub Profile](https://github.com/BilalSaeed1234)
